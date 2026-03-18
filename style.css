@@ -1,0 +1,46 @@
+body{
+    background-color: ivory;
+}
+
+.box-model{
+    background-color: lightgrey;
+    border: 15px solid white;
+    border-radius: 5%;
+    padding: 50px;
+    margin: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border-color: aliceblue;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+
+}
+
+.hero-content{
+    text-align: center;
+}
+
+#hero-nav{
+    display: flex;
+}
+
+
+#bottom-nav{
+    background-color: cornsilk;
+}
