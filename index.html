@@ -3,96 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caroline Oriama - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio</title>
 </head>
 <body>
+    <div class="portfolio-container">
+        <!-- Main Hero Section -->
+        <main>
+            <section class="hero-section">
+                <!-- Header inside the card for that clean top-alignment -->
+                <header class="header">
+                    <a href="mailto:carolineoriama@gmail.com" class="email-link">carolineoriama@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://github.com" aria-label="GitHub" target="_blank"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="https://youtube.com" aria-label="YouTube" target="_blank"><i class="ph ph-youtube-logo"></i></a>
+                    </div>
+                </header>
 
-<main>
+                <!-- Profile Image with Name Tag -->
+                <div class="hero-content">
+                    <div class="profile-wrapper">
+                        <img src="WhatsApp Image 2026-03-17 at 9.16.23 AM.jpeg" alt="Caroline Oriama" class="profile-pic">
+                        <div class="name-tag">
+                            <span>Caroline Oriama</span> <span class="wave">👋</span>
+                        </div>
+                    </div>
 
-    <div class="box-model">
+                    <!-- Headline -->
+                    <h1 class="headline">Turning complex<br>problems into elegant<br>digital solutions.</h1>
 
-        <header>
-            <div class="top-bar">
-                <p>carolineoriama@gmail.com</p>
-
-                <nav>
-                    <ul>
-                        <li><a href="https://www.flaticon.com/free-icons/github" title="github icons">Github icons created by Pixel perfect - Flaticon</a></li>
-                        <li><a href="#">LinkedIn</a></li>
-                        <li><a href="#">YouTube</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-
-
-        <section class="hero">
-
-    
-            <div class="hero-profile">
-                <img src="WhatsApp Image 2026-03-17 at 9.16.23 AM.jpeg" alt="Profile Picture" class="profile-img">
-                <p>Caroline Oriama</p>
-            </div>
-
-        
-            <div class="hero-content">
-                <h1>Turning complex<br/> problems into elegant<br/> digital solutions</h1>
-                <button>Download CV</button>
-            </div>
-
-    
-            <nav id="hero-nav">
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Profile</a></li>
-                    <li><a href="#">Settings</a></li>
-                    <li><a href="#">Projects</a></li>
-                    <li><a href="#">Skills</a></li>
-                </ul>
-            </nav>
-
-        </section>
-
-
-    
-        <section class="about">
-
-            <div class="about-container">
-
-            
-                <div class="about-image">
-                    <img src="WhatsApp Image 2026-03-17 at 9.16.23 AM.jpeg" alt="About me">
+                    <!-- CTA Button -->
+                    <button class="btn-primary">
+                        Download CV <i class="ph ph-download-simple"></i>
+                    </button>
                 </div>
 
-            
-                <div class="about-text">
-                    <h2>About Me</h2>
-                    <p>
-                    
-                        Caroline Oriama is a passionate software developer with a strong foundation in software engineering and a growing expertise in building practical, user-centered applications. She enjoys transforming complex ideas into clean, functional, and efficient digital solutions, with experience spanning web development, databases, and system design. Caroline has worked on projects such as dynamic web applications and management systems, demonstrating her ability to combine technical skills with problem-solving creativity. She is particularly interested in modern technologies, including backend development, APIs, and emerging fields like artificial intelligence. Driven by curiosity and continuous learning, she is constantly refining her skills, exploring new tools, and seeking opportunities to build impactful and scalable solutions.
-                    </p>
+                <!-- Floating Navigation -->
+                <div class="floating-nav-container">
+                    <nav class="floating-nav">
+                        <a href="#" class="nav-item active">
+                            <i class="ph-fill ph-house"></i>
+                            <span>Home</span>
+                        </a>
+                        <a href="#profile" class="nav-item"><i class="ph ph-user"></i></a>
+                        <a href="#settings" class="nav-item"><i class="ph ph-gear"></i></a>
+                        <a href="#projects" class="nav-item"><i class="ph ph-laptop"></i></a>
+                        <a href="#contact" class="nav-item"><i class="ph ph-device-mobile"></i></a>
+                    </nav>
                 </div>
+            </section>
 
-            </div>
-
-        </section>
-
-
-    
-        <footer>
-            <nav id="bottom-nav">
-                <ul>
-                    <li><a href="#">GitHub</a></li>
-                    <li><a href="#">LinkedIn</a></li>
-                    <li><a href="#">YouTube</a></li>
-                </ul>
-            </nav>
-        </footer>
-
+            <!-- Bottom Section (White Card equivalent) -->
+            <section class="bottom-section" id="profile">
+                <div class="about-tag">
+                    <span>About Me</span>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-image-col">
+                        <img src="WhatsApp Image 2026-03-17 at 9.16.23 AM.jpeg" alt="Caroline Oriama" class="about-img">
+                    </div>
+                    <div class="about-text-col">
+                        <p>
+                            I'm Caroline Oriama, a passionate software developer with a strong foundation in software engineering and a growing expertise in building practical, user-centered applications. My work isn't just about writing programs — it's about crafting intelligent, efficient, and innovative solutions that push the boundaries of what's possible in the digital space.
+                        </p>
+                        <p>
+                            Over the years, I've worked on everything from dynamic web applications to management systems, blending engineering precision with creative design thinking. Whether I'm designing a robust back-end architecture, polishing a pixel-perfect front-end, or exploring exciting fields like artificial intelligence, I'm constantly refining my skills and seeking opportunities to build impactful, scalable solutions.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
     </div>
-
-</main>
-
 </body>
 </html>
